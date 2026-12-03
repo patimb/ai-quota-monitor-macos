@@ -368,7 +368,7 @@ struct AboutView: View {
                 ForEach(AppLinks.socials) { SocialIconButton(social: $0) }
             }
             .padding(.bottom, 12)
-            Text("Copyright © 2026 Patrick Imbault. All rights reserved.")
+            Text("Copyright © 2026 Patrick Imbault. Released under the MIT License.")
                 .font(.system(size: 10)).foregroundStyle(.secondary)
                 .multilineTextAlignment(.center)
                 .fixedSize(horizontal: false, vertical: true)
